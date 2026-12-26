@@ -1,0 +1,1 @@
+INSERT INTO t_shuju(shujuId,shujuName,sjleixingId) VALUES (1,'旧试卷纸',1),(2,'饮料瓶',1),(3,'快递纸箱',2),(4,'草稿纸',1),(5,'果皮',3),(6,'纸袋',2),(7,'易拉罐',2),(8,'菜叶',3);
